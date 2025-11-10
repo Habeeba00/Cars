@@ -1,0 +1,71 @@
+
+.How-work-title{
+  display: inline-block;
+  background-color: #e7f3ff !important;
+  color: #1572D3;
+  border-radius: 8px;
+  padding: 8px 24px;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 150%;
+  text-transform: uppercase;
+}
+.second-txt{
+  height: 26px;
+  font-size: 38px;
+  line-height: 130%;
+  font-weight: 500;
+  color: #333333;
+  margin-top: 16px;
+}
+
+.car-brands-container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  flex-wrap: wrap;
+}
+
+
+.step-card {
+  text-align: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.icon-wrapper{
+  background-color: #ECF5FF;
+  color: #1572D3;
+  width: 112px;
+  height: 112px;
+  border-radius: 16px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.step-card h4{
+  /* width: auto;
+  max-width: 100%;
+  height: auto; */
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 150%;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+.step-card p{
+  width: auto;
+  max-width: 180px;
+  height: auto;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 150%;
+  color: #6D6D6D;
+  /* padding-top: 8px; */
+}

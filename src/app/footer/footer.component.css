@@ -1,0 +1,111 @@
+.rentcars-footer {
+  background-color: #0a1929;
+  color:#FFFFFF;
+  padding: 60px 0 20px;
+}
+
+.brand-header .footer-logo {
+  display: inline-block;
+  margin-bottom: 0;
+  width: 24px;
+  height: 25.7px;
+  object-fit: contain;
+  vertical-align: middle;
+}
+
+.brand-header .title {
+  display: inline-block;
+  margin-left: 10px;
+  vertical-align: middle;
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+  display: inline-block;
+  letter-spacing: 0.5px;
+  margin-bottom: 0;
+  vertical-align: middle;
+}
+
+
+
+.footer-contact {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.contact-item img {
+  width: 24px;
+  height: 24px;
+  color: #D6D6D6;
+  margin-top: 2px;
+}
+.contact-item span {
+  color: #D6D6D6;
+}
+
+.footer-title {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #D6D6D6;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #1572D3;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icon {
+  width: 24px;
+  height: 24px;
+  color: #D6D6D6;
+
+}
+
+.social-icon:hover {
+  background-color: #2196F3;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+  margin-top: 40px;
+  text-align: left;
+}
+
+.copyright {
+  color:#D6D6D6;
+  font-size: 12px;
+  font-weight: 400;
+  margin: 0;
+}

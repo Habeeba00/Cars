@@ -1,0 +1,130 @@
+.app-buttons {
+  display: flex;
+  gap: 12px;
+}
+.app-title{
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 120%;
+  color: #282828;
+  margin-bottom: 40px;
+  margin-top: 8px;
+}
+.text-primary{
+  color: #1572D3;
+}
+.app-subtitle{
+  font-size: 16px;
+  font-weight: 400;
+  color: #3E3E3E;
+  margin-bottom: 25px;
+}
+
+
+.contact-form {
+  max-width: 375px;
+}
+
+.form-input {
+  width: 100%;
+  height: 56px;
+  background-color: #CEDCFF;
+  border: none;
+  border-radius: 61px;
+  padding: 15px 25px;
+  font-size: 14px;
+  color: #333;
+}
+
+.form-input::placeholder {
+  color: #333;
+  opacity: 0.7;
+}
+
+.form-input:focus {
+  background-color: #c9dff2;
+  box-shadow: 0 0 0 0.2rem rgba(33, 150, 243, 0.15);
+  border: none;
+  outline: none;
+}
+
+.send-btn {
+  background-color: #1572D3;
+  color: #ffffff;
+  Width:159px;
+  Height:48px;
+  border-radius:8px;
+  Padding:8px;
+  Gap:8px;
+}
+.send-btn:hover {
+  background-color: #0d5bb5;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(33, 150, 243, 0.3);
+}
+
+
+
+
+
+.app-download-section {
+  position: relative;
+  background-image: url('../../assets/images/Vector.png');
+  background-size: 35%;
+  background-position:left center;
+  background-repeat: no-repeat;
+  min-height: 40vh;
+  overflow: hidden;
+  /* padding: 60px 0; */
+}
+
+.app-download-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+
+
+.phone-mockup {
+  position: relative;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.phone-mockup::before {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: 10px;
+  width: 95%;
+  height: 100%;
+  background-image: url('../../assets/images/iPhone14Pro.png');
+  background-size:contain;
+  /* background-position: center; */
+  background-repeat: no-repeat;
+  border-radius: 55px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.phone-screen {
+  position: relative;
+  width: 100%;
+  padding-top: 125%;
+  overflow: hidden;
+  border-radius: 40px;
+  z-index: 1;
+}
+
+.phone-screen img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 40px;
+  display: block;
+}
+
+
