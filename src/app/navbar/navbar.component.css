@@ -14,8 +14,13 @@
   object-fit: contain;
 
 }
+.nav {
+  gap: 0.75rem !important;
+}
+
 .nav-link{
     font-size: 16px;
+    padding: 0.5rem 0.5rem !important;
     font-weight: 500;
     color: #1a1a1a;
     line-height: 150%;

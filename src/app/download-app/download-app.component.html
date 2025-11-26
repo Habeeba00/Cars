@@ -1,54 +1,45 @@
-<section class="download-page  app-download-section">
+<section class="download-page app-download-section">
   <div class="container">
     <div class="row align-items-center">
 
       <div class="col-md-6 mb-4">
         <div class="app-content">
           <h1 class="app-title">
-            Download Rentcars<br>
-            App for <span class="text-primary">FREE</span>
+            {{ 'DOWNLOAD.APP_TITLE_PART1' | translate }}<br>
+            {{ 'DOWNLOAD.APP_TITLE_PART2' | translate }} <span class="text-primary">{{ 'DOWNLOAD.APP_TITLE_FREE' | translate }}</span>
           </h1>
-          <p class="app-subtitle">For faster, easier booking and exclusive deals.</p>
-            <div class="app-buttons mb-5">
-          <img src="../../assets/images/Frame 2.png" alt="app-store" class="img-fluid"/>
-            </div>
+          <p class="app-subtitle">{{ 'DOWNLOAD.APP_SUBTITLE' | translate }}</p>
+          <div class="app-buttons mb-5">
+            <img src="../../assets/images/Frame 2.png" alt="app-store" class="img-fluid"/>
+          </div>
 
-
-              <form class="contact-form">
+          <form class="contact-form">
             <div class="mb-3">
-              <input type="text" class="form-control form-input" placeholder="Name" required>
+              <input type="text" class="form-control form-input" [placeholder]="'DOWNLOAD.NAME_PLACEHOLDER' | translate" required>
             </div>
             <div class="mb-3">
-              <input type="tel" class="form-control form-input" placeholder="Phone Number" required>
+              <input type="tel" class="form-control form-input" [placeholder]="'DOWNLOAD.PHONE_PLACEHOLDER' | translate" required
+              style="text-align: right; direction: rtl;">
             </div>
             <div class="mb-3">
-              <input type="email" class="form-control form-input" placeholder="Email" required>
+              <input type="email" class="form-control form-input" [placeholder]="'DOWNLOAD.EMAIL_PLACEHOLDER' | translate" required>
             </div>
             <div class="text-center">
-            <button type="submit" class="btn btn-primary send-btn ">Send</button>
+              <button type="submit" class="btn btn-primary send-btn">{{ 'DOWNLOAD.SEND_BUTTON' | translate }}</button>
             </div>
           </form>
         </div>
       </div>
 
-
-
-
       <div class="col-md-6">
-
         <div class="phone-mockup">
-            <div class="phone-screen">
-              <img src="../../assets/images/main.png" alt="phone-screen"/>
-            </div>
+          <div class="phone-screen">
+            <img src="../../assets/images/main.png" alt="phone-screen"/>
+          </div>
         </div>
-
       </div>
 
-
-
     </div>
-
-
   </div>
 </section>
 <app-footer></app-footer>

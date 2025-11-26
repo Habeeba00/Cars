@@ -11,10 +11,14 @@ export class CarsDataService {
 
   constructor(private _httpClient:HttpClient) { }
 
-  getCars():Observable<any>{
-    return this._httpClient.get("https://myfakeapi.com/api/cars/").pipe(
-    map((response: any) => response.cars.slice(0, 4))
-    );}
+getCars(limit: number): Observable<any>{
+  return this._httpClient.get("https://myfakeapi.com/api/cars/").pipe(
+    map((response: any) => response.cars.slice(0, limit))
+  );}
 
+
+  getCarById(id:number):Observable<any>{
+    return this._httpClient.get(`https://myfakeapi.com/api/cars/${id}`);
+  }
 
 }

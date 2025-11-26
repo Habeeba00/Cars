@@ -19,7 +19,7 @@ constructor(private CarsDataService:CarsDataService){
   // this.cars=CarsDataService.cars;
 
 
-  this.CarsDataService.getCars().subscribe((res) => {
+  this.CarsDataService.getCars(4).subscribe((res) => {
       console.log(res);
       this.Cars = res;
     });

@@ -1,31 +1,73 @@
 <div class="navbar-container">
   <div class="container">
     <div class="row align-items-center">
-
       <div class="col-auto">
         <div class="d-flex align-items-center">
-          <img src="../../assets/images/Frame3.png" alt="Logo" class="logo-img" />
+          <img
+            src="../../assets/images/Frame3.png"
+            alt="Logo"
+            class="logo-img"
+          />
           <span class="logo-text">RENTCARS</span>
         </div>
       </div>
 
       <div class="col">
         <nav class="nav d-flex gap-4 justify-content-center py-3">
-          <a class="nav-link" routerLink="become-renter" routerLinkActive="active">Become a renter</a>
-          <a class="nav-link" routerLink="rental-deals"routerLinkActive="active">Rental deals</a>
-          <a class="nav-link" routerLink="how-work"routerLinkActive="active">How it work</a>
-          <a class="nav-link" routerLink="why-us"routerLinkActive="active">Why choose us</a>
+          <a
+            class="nav-link"
+            routerLink="become-renter"
+            routerLinkActive="active"
+            >{{ "NAVBAR.BECOME_RENTER" | translate }}</a
+          >
+          <a
+            class="nav-link"
+            routerLink="rental-deals"
+            routerLinkActive="active"
+            >{{ "NAVBAR.RENTAL_DEALS" | translate }}</a
+          >
+          <a class="nav-link" routerLink="how-work" routerLinkActive="active">{{
+            "NAVBAR.HOW_IT_WORKS" | translate
+          }}</a>
+          <a class="nav-link" routerLink="why-us" routerLinkActive="active">{{
+            "NAVBAR.WHY_CHOOSE_US" | translate
+          }}</a>
         </nav>
       </div>
 
-
       <div class="col-auto">
-          <div class="d-flex align-items-center gap-3">
-            <a class="btn-signin" routerLink="/signin">Sign in</a>
-            <button class="btn btn-primary btn-signup"routerLink="/signup" >Sign up</button>
+        <div class="d-flex align-items-center gap-3">
+          <a class="btn-signin" routerLink="/signin">{{
+            "NAVBAR.SIGN_IN" | translate
+          }}</a>
+          <button class="btn btn-primary btn-signup" routerLink="/signup">
+            {{ "NAVBAR.SIGN_UP" | translate }}
+          </button>
+          <div class="dropdown">
+            <button
+              class="btn btn-outline-secondary dropdown-toggle"
+              type="button"
+              id="languageDropdown"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              {{ getCurrentLang() === "en" ? "English" : "العربية" }}
+            </button>
+            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+              <li>
+                <a class="dropdown-item" (click)="switchLanguage('en')"
+                  >English</a
+                >
+              </li>
+              <li>
+                <a class="dropdown-item" (click)="switchLanguage('ar')"
+                  >العربية</a
+                >
+              </li>
+            </ul>
           </div>
         </div>
-
+      </div>
     </div>
   </div>
 </div>

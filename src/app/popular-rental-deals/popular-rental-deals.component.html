@@ -4,14 +4,14 @@
 
       <div class="search-bar">
       <img src="../../assets/images/location.png" alt="Location">
-        <span class="search-text">Search By Name</span>
-        <button class="btn btn-primary search-btn">Search</button>
+        <span class="search-text">{{ 'POPULAR.SEARCH_BY_NAME' | translate }}</span>
+        <button class="btn btn-primary search-btn">{{ 'POPULAR.SEARCH' | translate }}</button>
       </div>
 
     <div class="row">
       <div class="col-12 text-center mb-4">
-      <span class="badge text-primary px-4 py-2 mb-3">popular RENTAL DEALS</span>
-      <h1 class="display-5 fw-bold sec-text">Most popular cars rental deals</h1>
+      <span class="badge text-primary px-4 py-2 mb-3">{{ 'POPULAR.POPULAR_RENTAL_DEALS' | translate }}</span>
+      <h1 class="display-5 fw-bold sec-text">{{ 'POPULAR.MOST_POPULAR_DEALS' | translate }}</h1>
       </div>
     </div>
 
@@ -53,13 +53,13 @@
 
             <div class="car-footer">
               <div class="price-section">
-                <span class="price-label">Price</span>
+                <span class="price-label">{{ 'POPULAR.PRICE' | translate }}</span>
                 <span class="price">{{ car.price }}<span class="price-period">/day</span></span>
               </div>
             </div>
             <div class="text-center">
-              <button class="btn rent-btn" [disabled]="!car.availability">
-                {{ car.availability ? 'Rent Now' : 'Not Available' }}
+              <button class="btn rent-btn" [routerLink]="['/car-details',car.id]" [disabled]="!car.availability">
+                {{ car.availability ? ('POPULAR.RENT_NOW' | translate) : ('POPULAR.NOT_AVAILABLE' | translate) }}
                 <i class="bi bi-arrow-right"></i>
               </button>
             </div>
@@ -79,7 +79,7 @@
       <div class="col-12 text-center">
         <div class="last">
         <button class="btn btn-outline-secondary btn-custom"
-          routerLink="/Cars/src/app/allcars/allcars.component.html">Show all vehicles
+          routerLink="../allcars">{{ 'POPULAR.SHOW_ALL_VEHICLES' | translate }}
           <img src="../../assets/images/arrow-right.png" alt="Arrow Right">
         </button>
         </div>

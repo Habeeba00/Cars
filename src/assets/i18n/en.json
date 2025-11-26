@@ -1,0 +1,102 @@
+{
+  "NAVBAR": {
+    "BECOME_RENTER": "Become a renter",
+    "RENTAL_DEALS": "Rental deals",
+    "HOW_IT_WORKS": "How it works",
+    "WHY_CHOOSE_US": "Why choose us",
+    "SIGN_IN": "Sign in",
+    "SIGN_UP": "Sign up"
+  },
+  "HERO": {
+    "TITLE_PART1": "Find, book and",
+    "TITLE_PART2": "rent a car",
+    "TITLE_HIGHLIGHT": "Easily",
+    "SUBTITLE_PART1": "Get a car wherever and whenever you",
+    "SUBTITLE_PART2": "need it with your iOS and Android device."
+    },
+  "POPULAR": {
+    "SEARCH_BY_NAME": "Search By Name",
+    "SEARCH": "Search",
+    "POPULAR_RENTAL_DEALS": "Popular Rental Deals",
+    "MOST_POPULAR_DEALS": "Most Popular Cars Rental Deals",
+    "PRICE": "Price",
+    "RENT_NOW": "Rent Now",
+    "NOT_AVAILABLE": "Not Available",
+    "SHOW_ALL_VEHICLES": "Show all vehicles"
+  },
+  "HOW_WORKS": {
+    "TITLE": "How It Works",
+    "SUBTITLE": "Rent with following 3 working steps",
+    "STEP1_TITLE": "Choose location",
+    "STEP1_DESCRIPTION": "Choose your and find your best car",
+    "STEP2_TITLE": "Pick-up date",
+    "STEP2_DESCRIPTION": "Select your pick up date and time to book your car",
+    "STEP3_TITLE": "Book your car",
+    "STEP3_DESCRIPTION": "Book your car and we will deliver it directly to you"
+  },
+  "WHY_US": {
+    "TITLE": "Why Choose Us",
+    "SUBTITLE": "We offer the best experience with our rental deals",
+    "FEATURE1_TITLE": "Best price guaranteed",
+    "FEATURE1_DESCRIPTION": "Find a lower price? We'll refund you 100% of the difference.",
+    "FEATURE2_TITLE": "Experience driver",
+    "FEATURE2_DESCRIPTION": "Don't have driver? Don't worry, we have many experienced driver for you.",
+    "FEATURE3_TITLE": "24 hour car delivery",
+    "FEATURE3_DESCRIPTION": "Book your car anytime and we will deliver it directly to you.",
+    "FEATURE4_TITLE": "24/7 technical support",
+    "FEATURE4_DESCRIPTION": "Have a question? Contact Rentcars support any time when you have problem."
+  },
+  "TESTIMONIALS": {
+    "TITLE": "TESTIMONIALS",
+    "SUBTITLE": "What people say about us?"
+  },
+  "DOWNLOAD": {
+    "APP_TITLE_PART1": "Download Rentcars",
+    "APP_TITLE_PART2": "App for",
+    "APP_TITLE_FREE": "FREE",
+    "APP_SUBTITLE": "For faster, easier booking and exclusive deals.",
+    "NAME_PLACEHOLDER": "Name",
+    "PHONE_PLACEHOLDER": "Phone Number",
+    "EMAIL_PLACEHOLDER": "Email",
+    "SEND_BUTTON": "Send"
+  },
+  "FOOTER": {
+    "ADDRESS": "25566 Hc 1, Glenallen,<br>Alaska, 99588, USA",
+    "OUR_PRODUCT": "Our Product",
+    "CAREER": "Career",
+    "CAR": "Car",
+    "PACKAGES": "Packages",
+    "FEATURES": "Features",
+    "PRICELINE": "Priceline",
+    "RESOURCES": "Resources",
+    "DOWNLOAD": "Download",
+    "HELP_CENTRE": "Help Centre",
+    "GUIDES": "Guides",
+    "PARTNER_NETWORK": "Partner Network",
+    "CRUISES": "Cruises",
+    "DEVELOPER": "Developer",
+    "ABOUT_RENTCARS": "About Rentcars",
+    "WHY_CHOOSE_US": "Why choose us",
+    "OUR_STORY": "Our Story",
+    "INVESTOR_RELATIONS": "Investor Relations",
+    "PRESS_CENTER": "Press Center",
+    "ADVERTISE": "Advertise",
+    "FOLLOW_US": "Follow Us",
+    "COPYRIGHT": "Copyright 2023 • Rentcars, All Rights Reserved"
+  },
+    "ALLCARS": {
+    "POPULAR_RENTAL_DEALS": "Popular Rental Deals",
+    "MOST_POPULAR_DEALS": "Most Popular Cars Rental Deals",
+    "PRICE": "Price",
+    "RENT_NOW": "Rent Now",
+    "NOT_AVAILABLE": "Not Available"
+  },
+  "CAR_DETAILS": {
+    "WHY_CHOOSE_US": "Why Choose Us",
+    "BEST_EXPERIENCE": "We offer the best experience with our rental deals",
+    "PRICE": "Price",
+    "MODEL": "Model",
+    "RENT_NOW": "Rent Now",
+    "NOT_AVAILABLE": "Not Available"
+  }
+}
