@@ -1,0 +1,103 @@
+{
+  "NAVBAR": {
+  "BECOME_RENTER": "كن مالك",
+  "RENTAL_DEALS": "عروض التأجير",
+  "HOW_IT_WORKS": "كيف تعمل",
+  "WHY_CHOOSE_US": "لماذا تختارنا",
+  "SIGN_IN": "تسجيل الدخول",
+  "SIGN_UP": "إنشاء حساب"
+    },
+  "HERO": {
+    "TITLE_PART1": "ابحث، احجز و",
+    "TITLE_PART2": "استأجر سيارة",
+    "TITLE_HIGHLIGHT": "بسهولة",
+    "SUBTITLE_PART1": "احصل على سيارة أينما ومتى",
+    "SUBTITLE_PART2": "احتجتها مع جهاز iOS و Android الخاص بك"
+  },
+  "POPULAR": {
+    "SEARCH_BY_NAME": "البحث بالاسم",
+    "SEARCH": "بحث",
+    "POPULAR_RENTAL_DEALS": "عروض التأجير الشائعة",
+    "MOST_POPULAR_DEALS": "أشهر عروض تأجير السيارات",
+    "PRICE": "السعر",
+    "PER_DAY": "/يوم",
+    "RENT_NOW": "إستأجر الآن",
+    "NOT_AVAILABLE": "غير متاح",
+    "SHOW_ALL_VEHICLES": "عرض جميع المركبات"
+  },
+  "HOW_WORKS": {
+    "TITLE": "كيف تعمل",
+    "SUBTITLE": "استأجر باتباع 3 خطوات عمل",
+    "STEP1_TITLE": "اختر الموقع",
+    "STEP1_DESCRIPTION": "اختر موقعك وابحث عن أفضل سيارة لك",
+    "STEP2_TITLE": "تاريخ الاستلام",
+    "STEP2_DESCRIPTION": "حدد تاريخ ووقت الاستلام لحجز سيارتك",
+    "STEP3_TITLE": "احجز سيارتك",
+    "STEP3_DESCRIPTION": "احجز سيارتك وسنقوم بتسليمها لك مباشرة"
+  },
+  "WHY_US": {
+    "TITLE": "لماذا تختارنا",
+    "SUBTITLE": "نحن نقدم أفضل تجربة مع عروض التأجير لدينا",
+    "FEATURE1_TITLE": "أفضل سعر مضمون",
+    "FEATURE1_DESCRIPTION": "وجدت سعر أقل؟ سنرد لك 100% من الفرق.",
+    "FEATURE2_TITLE": "سائق ذو خبرة",
+    "FEATURE2_DESCRIPTION": "لا تملك سائق؟ لا تقلق، لدينا العديد من السائقين ذوي الخبرة لك.",
+    "FEATURE3_TITLE": "تسليم السيارة خلال 24 ساعة",
+    "FEATURE3_DESCRIPTION": "احجز سيارتك في أي وقت وسنقوم بتسليمها لك مباشرة.",
+    "FEATURE4_TITLE": "دعم فني على مدار الساعة",
+    "FEATURE4_DESCRIPTION": "لديك سؤال؟ اتصل بدعم Rentcars في أي وقت عندما تواجه مشكلة."
+  },
+  "TESTIMONIALS": {
+    "TITLE": "آراء العملاء",
+    "SUBTITLE": "ماذا يقول الناس عنا؟"
+  },
+  "DOWNLOAD": {
+    "APP_TITLE_PART1": "حمّل تطبيق Rentcars",
+    "APP_TITLE_PART2": "مجاناً",
+    "APP_TITLE_FREE": "",
+    "APP_SUBTITLE": "لحجوزات أسرع وأسهل وعروض حصرية.",
+    "NAME_PLACEHOLDER": "الاسم",
+    "PHONE_PLACEHOLDER": "رقم الهاتف",
+    "EMAIL_PLACEHOLDER": "البريد الإلكتروني",
+    "SEND_BUTTON": "إرسال"
+  },
+  "FOOTER": {
+    "ADDRESS": "25566 Hc 1، Glenallen،<br>ألاسكا، 99588، الولايات المتحدة",
+    "OUR_PRODUCT": "منتجاتنا",
+    "CAREER": "الوظائف",
+    "CAR": "سيارة",
+    "PACKAGES": "الباقات",
+    "FEATURES": "المميزات",
+    "PRICELINE": "خط الأسعار",
+    "RESOURCES": "المصادر",
+    "DOWNLOAD": "تحميل",
+    "HELP_CENTRE": "مركز المساعدة",
+    "GUIDES": "الإرشادات",
+    "PARTNER_NETWORK": "شبكة الشركاء",
+    "CRUISES": "رحلات بحرية",
+    "DEVELOPER": "المطور",
+    "ABOUT_RENTCARS": "عن Rentcars",
+    "WHY_CHOOSE_US": "لماذا تختارنا",
+    "OUR_STORY": "قصتنا",
+    "INVESTOR_RELATIONS": "علاقات المستثمرين",
+    "PRESS_CENTER": "مركز الصحافة",
+    "ADVERTISE": "الإعلان",
+    "FOLLOW_US": "تابعنا",
+    "COPYRIGHT": "حقوق الطبع 2023 • Rentcars، جميع الحقوق محفوظة"
+  },
+  "ALLCARS": {
+    "POPULAR_RENTAL_DEALS": "عروض التأجير الشائعة",
+    "MOST_POPULAR_DEALS": "أشهر عروض تأجير السيارات",
+    "PRICE": "السعر",
+    "RENT_NOW": "إستأجر الآن",
+    "NOT_AVAILABLE": "غير متاح"
+  },
+  "CAR_DETAILS": {
+    "WHY_CHOOSE_US": "لماذا تختارنا",
+    "BEST_EXPERIENCE": "نحن نقدم أفضل تجربة مع عروض التأجير لدينا",
+    "PRICE": "السعر",
+    "MODEL": "الموديل",
+    "RENT_NOW": "إستأجر الآن",
+    "NOT_AVAILABLE": "غير متاح"
+  }
+}
